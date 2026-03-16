@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "PnokPkWU6/sty9F1ibG9Iaw9jjR8p4jGQHHEJJe7YyCuyi0ZwzZPXgCIk+g6vaDSMPc9s/AuH5QGbzUfAPLbAA==",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\AI POC\\BMad\\PolicyManagement\\BE\\bmad-policymanagement-BE\\PolicyPilot.Api\\PolicyPilot.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rajnish.sharma\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\rajnish.sharma\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\rajnish.sharma\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.16.0\\microsoft.identitymodel.abstractions.8.16.0.nupkg.sha512",
+    "C:\\Users\\rajnish.sharma\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.16.0\\microsoft.identitymodel.jsonwebtokens.8.16.0.nupkg.sha512",
+    "C:\\Users\\rajnish.sharma\\.nuget\\packages\\microsoft.identitymodel.logging\\8.16.0\\microsoft.identitymodel.logging.8.16.0.nupkg.sha512",
+    "C:\\Users\\rajnish.sharma\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.16.0\\microsoft.identitymodel.tokens.8.16.0.nupkg.sha512",
+    "C:\\Users\\rajnish.sharma\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.16.0\\system.identitymodel.tokens.jwt.8.16.0.nupkg.sha512"
+  ],
+  "logs": []
+}
