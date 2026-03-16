@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "++NU/SSOwGY0MkCpPnxMmEPcIaADNW/Z7M8j1qInw5E=",
+  "Source": "PolicyPilot.Api",
+  "BasePath": "_content/PolicyPilot.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
